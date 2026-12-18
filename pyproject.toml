@@ -8,6 +8,7 @@ dependencies = [
     "notebook>=7",
     "numpy",
     "pandas",
+    "scipy>=1.18.1",
 ]
 
 [dependency-groups]

@@ -324,6 +324,7 @@ dependencies = [
     { name = "notebook" },
     { name = "numpy" },
     { name = "pandas" },
+    { name = "scipy" },
 ]
 
 [package.dev-dependencies]
@@ -338,6 +339,7 @@ requires-dist = [
     { name = "notebook", specifier = ">=7" },
     { name = "numpy" },
     { name = "pandas" },
+    { name = "scipy", specifier = ">=1.18.1" },
 ]
 
 [package.metadata.requires-dev]
