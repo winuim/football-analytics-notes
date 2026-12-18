@@ -1,0 +1,13 @@
+.venv/
+data/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.cache/
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.*

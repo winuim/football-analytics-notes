@@ -1,0 +1,14 @@
+[project]
+name = "football-analytics-notes"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib",
+    "mplsoccer",
+    "notebook>=7",
+    "numpy",
+    "pandas",
+]
+
+[dependency-groups]
+dev = ["ruff"]
