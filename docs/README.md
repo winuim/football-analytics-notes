@@ -1,1 +1,1 @@
-ここには[学習ロードマップ](roadmap.md)、学習メモ、[記事テンプレート](article-template.md)を置きます。Zenn 記事の下書きは [articles/](../articles/) に保存します。
+ここには[学習ロードマップ](roadmap.md)と学習メモを置きます。記事の作成とプレビューは [zenn-contents の手順](https://github.com/winuim/zenn-contents#readme)に従います。

@@ -4,14 +4,14 @@
 
 ## テーマと成果物
 
-原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、既存の環境確認用 Notebook 以外のファイル名と記事タイトルは案とする。
+原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、第5回以降のファイル名と記事タイトルは案とする。記事と掲載画像は [zenn-contents](https://github.com/winuim/zenn-contents) で管理する。下書きの閲覧には権限が必要。公開後は Zenn の記事 URL に更新する。
 
-| 公式教材 | Notebook | Zenn 記事案 |
+| 公式教材 | Notebook | Zenn 記事・企画 |
 | --- | --- | --- |
-| [Getting Started](https://soccermatics.readthedocs.io/en/latest/gettingstarted.html) | [00_setup.ipynb](../notebooks/00_setup.ipynb) | uv と Jupyter でピッチに点を描いてみた |
-| [入門・StatsBomb](https://soccermatics.readthedocs.io/en/latest/gallery/plot_UsingStatsbomb.html) | `01_events.ipynb` | 公開試合のイベントを読み込み、時刻と選手名を確認してみた |
-| [第1章・シュート](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PlottingShots.html) | `02_shots.ipynb` | シュート位置をゴールの成否で色分けしてみた |
-| [第1章・パス](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PlottingPasses.html) | `03_passes.ipynb` | 1選手のパスの始点と終点を矢印で結んでみた |
+| [Getting Started](https://soccermatics.readthedocs.io/en/latest/gettingstarted.html) | [00_setup.ipynb](../notebooks/00_setup.ipynb) | [第1回 uvとJupyterでピッチに点を描いてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-01-setup.md) |
+| [入門・StatsBomb](https://soccermatics.readthedocs.io/en/latest/gallery/plot_UsingStatsbomb.html) | [01_events.ipynb](../notebooks/01_events.ipynb) | [第2回 StatsBomb Open Dataで日本の最初のシュートを探してみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-02-events.md) |
+| [第1章・シュート](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PlottingShots.html) | [02_shots.ipynb](../notebooks/02_shots.ipynb) | [第3回 ドイツ対日本のシュートマップを描いてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-03-shots.md) |
+| [第1章・パス](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PlottingPasses.html) | [03_passes.ipynb](../notebooks/03_passes.ipynb) | [第4回 遠藤航選手のパスマップを描いてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-04-passes.md) |
 | [第1章・ネットワーク](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PassNetworks.html) | `04_pass_network.ipynb` | 選手間のパス本数を線の太さで表してみた |
 | [第2章・線形回帰](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_LinearRegression.html) | `05_regression.ipynb` | 散布図に回帰直線を引いてみた |
 | [第2章・得点期待値](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_xGModelFit.html) | `06_xg.ipynb` | シュートの距離と角度から得点確率（xG）を推定してみた |
@@ -34,6 +34,8 @@
 4. 表や図を元データと照合する。例えばシュート図なら、抽出した件数と描いた点の数を比べる。
 5. 疑問や気づき、教材と結果が違った場合はその条件を記録する。
 6. **教材の要点（日本語）・再現コード・結果・学び・参考リンク** を含む記事にする。独自分析や高度な検証は任意とする。
+
+分析用 PR と記事用 PR を相互にリンクし、両方のレビュー・マージと成果物の確認後に分析側 Issue を閉じる。
 
 Codex は環境準備や実装の補助に使う。教材の内容、コードの動作、結果の解釈は学習者本人が確認する。
 
