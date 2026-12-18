@@ -1,0 +1,45 @@
+# Soccermatics 学習ロードマップ
+
+[公式カリキュラム](https://soccermatics.readthedocs.io/en/latest/)に沿って、まずは公開データで教材の例を再現する。[環境構築](../README.md)と架空の座標による描画確認を終えたら、StatsBomb Open Data の公開試合を1つ選ぶ。シュート、パス、ネットワークの演習で同じ試合を使うと、図と元のイベントを照合しやすい。
+
+## テーマと成果物
+
+原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、既存の環境確認用 Notebook 以外のファイル名と記事タイトルは案とする。
+
+| 公式教材 | Notebook | Zenn 記事案 |
+| --- | --- | --- |
+| [Getting Started](https://soccermatics.readthedocs.io/en/latest/gettingstarted.html) | [00_setup.ipynb](../notebooks/00_setup.ipynb) | uv と Jupyter でピッチに点を描いてみた |
+| [入門・StatsBomb](https://soccermatics.readthedocs.io/en/latest/gallery/plot_UsingStatsbomb.html) | `01_events.ipynb` | 公開試合のイベントを読み込み、時刻と選手名を確認してみた |
+| [第1章・シュート](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PlottingShots.html) | `02_shots.ipynb` | シュート位置をゴールの成否で色分けしてみた |
+| [第1章・パス](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PlottingPasses.html) | `03_passes.ipynb` | 1選手のパスの始点と終点を矢印で結んでみた |
+| [第1章・ネットワーク](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PassNetworks.html) | `04_pass_network.ipynb` | 選手間のパス本数を線の太さで表してみた |
+| [第2章・線形回帰](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_LinearRegression.html) | `05_regression.ipynb` | 散布図に回帰直線を引いてみた |
+| [第2章・得点期待値](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_xGModelFit.html) | `06_xg.ipynb` | シュートの距離と角度から得点確率（xG）を推定してみた |
+| [第3章・スカウティング](https://soccermatics.readthedocs.io/en/latest/gallery/lesson3/plot_RadarPlot.html) | `07_scouting.ipynb` | レーダーチャートで選手の特徴を比べてみた |
+| [第4章・プレー評価](https://soccermatics.readthedocs.io/en/latest/gallery/lesson4/plot_ExpectedThreat.html) | `08_xt.ipynb` | パス前後の脅威度（xT）の差を計算してみた |
+| [第5章・ランダム性](https://soccermatics.readthedocs.io/en/latest/gallery/lesson5/plot_SimulateMatches.html) | `09_simulation.ipynb` | 同じ条件で試合を繰り返し、得点のばらつきを調べてみた |
+| [第5章・予測](https://soccermatics.readthedocs.io/en/latest/lesson5/Prediction.html) | `10_prediction.ipynb` | 試合結果の予測と実際の結果を比べてみた |
+| [第6章・空間分析](https://soccermatics.readthedocs.io/en/latest/gallery/lesson6/plot_VoronoiDiagrams.html) | `11_voronoi.ipynb` | ボロノイ図で各選手に最も近い領域を描いてみた |
+| [第7章・位置と動き](https://soccermatics.readthedocs.io/en/latest/lesson7/OffBallRuns.html) | `12_off_ball.ipynb` | ボールを持たない選手の走路を追ってみた |
+| [発展・第8章・身体データ](https://soccermatics.readthedocs.io/en/latest/gallery/lesson8/plot_AccDecRatio.html) | `13_acceleration.ipynb` | 選手の加速と減速の比を計算してみた |
+| [発展・第9章・クラスタリング](https://soccermatics.readthedocs.io/en/latest/gallery/lesson9/plot_ClusteringProgressivePasses.html) | `14_clusters.ipynb` | 前進するパスを似た軌道ごとにまとめてみた |
+
+予測やモデル評価は教材の演習と記事の範囲で扱う。[第10章の Web アプリ](https://soccermatics.readthedocs.io/en/latest/lesson10/Streamlit.html)、実用アプリ、分析基盤、ダッシュボード、サービス運用、データ取得基盤は対象外とする。必要になったら別リポジトリで独自に実装し、ライセンスも別途選ぶ。教材由来のコードのライセンスは維持する。
+
+## 1テーマの進め方
+
+1. 英語の教材を読み、今回確かめたいことを一つ決める。
+2. 入力データと計算の意味を、自分の言葉で日本語にまとめる。
+3. Notebook でコードを上から実行し、教材の例を再現する。
+4. 表や図を元データと照合する。例えばシュート図なら、抽出した件数と描いた点の数を比べる。
+5. 疑問や気づき、教材と結果が違った場合はその条件を記録する。
+6. **教材の要点（日本語）・再現コード・結果・学び・参考リンク** を含む記事にする。独自分析や高度な検証は任意とする。
+
+Codex は環境準備や実装の補助に使う。教材の内容、コードの動作、結果の解釈は学習者本人が確認する。
+
+## 実装前・公開前の確認
+
+- [公式 README](https://github.com/soccermatics/Soccermatics#readme) に従い、教材コード（Notebook 内を含む）には [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja) を適用する。MIT を一律に適用しない。複製・改変した部分は自作部分と区別し、原著者・出典・元ライセンス・変更内容を明記して非営利・継承条件を守る。
+- 教材本文の再利用はこの許諾に含まれない。本文・図・コードの翻訳や転載は許諾範囲に限る。未確認の場合は自分の言葉で要約し、自作の図とコードを使う。
+- [StatsBomb Open Data](https://github.com/hudl/open-data) の利用条件を確認し、分析結果の公開時は StatsBomb を出典として明記し、指定ロゴを使用する。外部データや素材には提供元の条件が適用される。詳細は[出典と利用条件](../THIRD_PARTY_NOTICES.md)を参照する。
+- 自作の学習コードと Notebook の自作部分は原則 [CC BY-NC-SA 4.0](../LICENSE) とする。自作の記事本文の著作権は著者が保持し、上記の許諾対象から除く。公開前に [Zenn 利用規約](https://zenn.dev/terms) を確認する。記事中のコードや外部素材にはそれぞれのライセンスが適用される。
