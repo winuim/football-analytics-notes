@@ -22,15 +22,22 @@ published: false
 
 ## 環境構築と実行コード
 
-今回確認した環境は Linux、uv 0.13.9、Python 3.12.14、Jupyter Notebook 7.7.0 です。
+今回、Codex で動作を確認した環境は Linux、uv 0.13.9、Python 3.12.14、Jupyter Notebook 7.7.0 です。
 
-[uv](https://docs.astral.sh/uv/getting-started/installation/) を用意し、[学習用リポジトリ](https://github.com/winuim/football-analytics-notes) をクローンしたディレクトリで次のコマンドを実行しました。
+Git と [uv](https://docs.astral.sh/uv/getting-started/installation/) を用意したら、ターミナルで次のコマンドを順に実行します。
 
 ```sh
+git clone https://github.com/winuim/football-analytics-notes.git
+cd football-analytics-notes
 uv sync --locked
+uv run jupyter notebook
 ```
 
-これで `uv.lock` に記録したバージョンに環境をそろえます。続いて [00_setup.ipynb](https://github.com/winuim/football-analytics-notes/blob/main/notebooks/00_setup.ipynb) の3つのコードセルを順に実行します。
+`uv sync --locked` でライブラリのバージョンを `uv.lock` にそろえ、最後のコマンドで Jupyter Notebook を起動します。
+
+1. ブラウザが自動で開かない場合は、ターミナルに表示されたトークン付きのローカル URL を開きます。
+2. ファイル一覧で `notebooks` フォルダを開き、[00_setup.ipynb](https://github.com/winuim/football-analytics-notes/blob/main/notebooks/00_setup.ipynb) を選びます。カーネルの選択を求められたら Python 3 を選びます。
+3. 最初のコードセルをクリックし、上から順に **Shift + Enter** で3つのコードセルを実行します。2つ目で表が、3つ目でピッチの図が表示されます。
 
 ### 1. ライブラリを読み込む
 
@@ -80,13 +87,13 @@ plt.show()
 
 ## つまずいた点と学んだこと
 
-今回は、全セルをまとめて実行して結果を元のファイルに保存するために、次のコマンドを使いました。再実行すると保存済みの出力も上書きされます。
+記事に載せた表と図は、Codex の実行環境で次のコマンドを使って保存しました。全セルを順に実行し、元のファイルの出力を上書きするコマンドです。ブラウザで上の手順を試すだけなら、この操作は不要です。
 
 ```sh
 uv run jupyter nbconvert --execute --inplace notebooks/00_setup.ipynb
 ```
 
-最初は Python の実行を担うカーネルが起動するところで `PermissionError` が出ました。今回の作業環境では、カーネルが使うローカル通信が制限されていました。ローカル通信を許可した環境で同じコマンドを実行すると、コードを変えずに表と図を保存できました。
+このコマンドを Codex で最初に実行したとき、カーネルの起動中に `PermissionError` が出ました。原因は、Codex のサンドボックスがカーネルに必要なローカル通信を制限していたことです。ローカル通信が許可された環境で同じコマンドを実行すると、コードを変えずに表と図を保存できました。
 
 描いてみて、座標を読むときはまず原点と軸の向きを確かめる理由がわかりました。例えば y の上下を逆に読んでも、点の数は3つのままです。件数に加えて、位置がわかっている1本を図の上で探すと、向きまで確認できます。
 
