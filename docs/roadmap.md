@@ -4,7 +4,7 @@
 
 ## テーマと成果物
 
-原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、第6回以降のファイル名と記事タイトルは案とする。記事と掲載画像は [zenn-contents](https://github.com/winuim/zenn-contents) で管理する。下書きの閲覧には権限が必要。公開後は Zenn の記事 URL に更新する。
+原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、第7回以降のファイル名と記事タイトルは案とする。記事と掲載画像は [zenn-contents](https://github.com/winuim/zenn-contents) で管理する。下書きの閲覧には権限が必要。公開後は Zenn の記事 URL に更新する。
 
 | 公式教材 | Notebook | Zenn 記事・企画 |
 | --- | --- | --- |
@@ -13,7 +13,7 @@
 | [第1章・シュート](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PlottingShots.html) | [02_shots.ipynb](../notebooks/02_shots.ipynb) | [第3回 ドイツ対日本のシュートマップを描いてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-03-shots.md) |
 | [第1章・パス](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PlottingPasses.html) | [03_passes.ipynb](../notebooks/03_passes.ipynb) | [第4回 遠藤航選手のパスマップを描いてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-04-passes.md) |
 | [第1章・ネットワーク](https://soccermatics.readthedocs.io/en/latest/gallery/lesson1/plot_PassNetworks.html) | [04_pass_network.ipynb](../notebooks/04_pass_network.ipynb) | [第5回 日本代表のパスネットワークを描いてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-05-pass-network.md) |
-| [第2章・線形回帰](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_LinearRegression.html) | `05_regression.ipynb` | 散布図に回帰直線を引いてみた |
+| [第2章・線形回帰](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_LinearRegression.html) | [05_regression.ipynb](../notebooks/05_regression.ipynb) | [第6回 線形回帰を学び、xGと得点数の関係を調べてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-06-regression.md) |
 | [第2章・得点期待値](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_xGModelFit.html) | `06_xg.ipynb` | シュートの距離と角度から得点確率（xG）を推定してみた |
 | [第3章・スカウティング](https://soccermatics.readthedocs.io/en/latest/gallery/lesson3/plot_RadarPlot.html) | `07_scouting.ipynb` | レーダーチャートで選手の特徴を比べてみた |
 | [第4章・プレー評価](https://soccermatics.readthedocs.io/en/latest/gallery/lesson4/plot_ExpectedThreat.html) | `08_xt.ipynb` | パス前後の脅威度（xT）の差を計算してみた |
