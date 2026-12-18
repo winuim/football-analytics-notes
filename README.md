@@ -29,6 +29,8 @@ uv run jupyter notebook
 
 演習は `notebooks/`、学習メモは `docs/` に保存します。外部データ用の `data/` は Git の管理対象外です。コードの確認には `uv run ruff check` を使います。
 
+[第6回の線形回帰](notebooks/05_regression.ipynb)は、架空データの基礎編と2022年ワールドカップ全64試合を使う応用編を順に実行します。応用編では初回に約200 MBの保存領域とネット接続が必要です。取得済みの JSON は再利用します。
+
 ## 学習記録と Zenn 記事
 
 [ロードマップ](docs/roadmap.md)から各回の実行済み Notebook と記事に進めます。Notebook と実行に必要な素材はここで管理し、下書き・掲載画像・Zenn CLI は [winuim/zenn-contents](https://github.com/winuim/zenn-contents#readme) で管理します。非公開の下書きの閲覧にはアクセス権が必要です。
