@@ -31,6 +31,8 @@ uv run jupyter notebook
 
 [第6回の線形回帰](notebooks/05_regression.ipynb)は、架空データの基礎編と2022年ワールドカップ全64試合を使う応用編を順に実行します。応用編では初回に約200 MBの保存領域とネット接続が必要です。[第7回の xG 推定](notebooks/06_xg.ipynb)、[第8回の選手比較](notebooks/07_scouting.ipynb)、[第9回の xT](notebooks/08_xt.ipynb)も同じデータを使い、取得済みの JSON は再利用します。
 
+[第10回の試合シミュレーション](notebooks/09_simulation.ipynb)は、このうちドイツ対日本の1試合だけを使います。乱数シードを固定しているので、上から順に実行すると同じ結果を確認できます。
+
 ## 学習記録と Zenn 記事
 
 [ロードマップ](docs/roadmap.md)から各回の実行済み Notebook と記事に進めます。Notebook と実行に必要な素材はここで管理し、下書き・掲載画像・Zenn CLI は [winuim/zenn-contents](https://github.com/winuim/zenn-contents#readme) で管理します。非公開の下書きの閲覧にはアクセス権が必要です。
