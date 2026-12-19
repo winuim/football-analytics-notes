@@ -33,6 +33,8 @@ uv run jupyter notebook
 
 [第10回の試合シミュレーション](notebooks/09_simulation.ipynb)は、このうちドイツ対日本の1試合だけを使います。乱数シードを固定しているので、上から順に実行すると同じ結果を確認できます。
 
+[第11回の試合結果予測](notebooks/10_prediction.ipynb)では2022年男子ワールドカップの試合一覧だけを使います。第2節終了時点の情報で第3節を予測し、16試合の結果と比較します。
+
 ## 学習記録と Zenn 記事
 
 [ロードマップ](docs/roadmap.md)から各回の実行済み Notebook と記事に進めます。Notebook と実行に必要な素材はここで管理し、下書き・掲載画像・Zenn CLI は [winuim/zenn-contents](https://github.com/winuim/zenn-contents#readme) で管理します。非公開の下書きの閲覧にはアクセス権が必要です。
