@@ -35,6 +35,8 @@ uv run jupyter notebook
 
 [第11回の試合結果予測](notebooks/10_prediction.ipynb)では2022年男子ワールドカップの試合一覧だけを使います。第2節終了時点の情報で第3節を予測し、16試合の結果と比較します。
 
+[第12回のボロノイ図](notebooks/11_voronoi.ipynb)ではドイツ対日本のイベントと StatsBomb 360 の選手位置を使います。初回はネット接続が必要で、取得済みのファイルは再利用します。
+
 ## 学習記録と Zenn 記事
 
 [ロードマップ](docs/roadmap.md)から各回の実行済み Notebook と記事に進めます。Notebook と実行に必要な素材はここで管理し、下書き・掲載画像・Zenn CLI は [winuim/zenn-contents](https://github.com/winuim/zenn-contents#readme) で管理します。非公開の下書きの閲覧にはアクセス権が必要です。
