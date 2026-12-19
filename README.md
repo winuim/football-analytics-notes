@@ -29,7 +29,7 @@ uv run jupyter notebook
 
 演習は `notebooks/`、学習メモは `docs/` に保存します。外部データ用の `data/` は Git の管理対象外です。コードの確認には `uv run ruff check` を使います。
 
-[第6回の線形回帰](notebooks/05_regression.ipynb)は、架空データの基礎編と2022年ワールドカップ全64試合を使う応用編を順に実行します。応用編では初回に約200 MBの保存領域とネット接続が必要です。[第7回の xG 推定](notebooks/06_xg.ipynb)と[第8回の選手比較](notebooks/07_scouting.ipynb)も同じデータを使い、取得済みの JSON は再利用します。
+[第6回の線形回帰](notebooks/05_regression.ipynb)は、架空データの基礎編と2022年ワールドカップ全64試合を使う応用編を順に実行します。応用編では初回に約200 MBの保存領域とネット接続が必要です。[第7回の xG 推定](notebooks/06_xg.ipynb)、[第8回の選手比較](notebooks/07_scouting.ipynb)、[第9回の xT](notebooks/08_xt.ipynb)も同じデータを使い、取得済みの JSON は再利用します。
 
 ## 学習記録と Zenn 記事
 
