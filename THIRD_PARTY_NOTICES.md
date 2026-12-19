@@ -17,3 +17,16 @@
 [提供元のリポジトリ](https://github.com/statsbomb/open-data)で、研究やサッカー分析に関心のある人向けに一部の大会データが公開されています。利用前に同リポジトリのライセンス PDF と [利用条件](https://github.com/statsbomb/open-data#terms--conditions)を確認してください。
 
 分析結果や知見を Zenn などで公開・共有・配布する際は、データ提供元として StatsBomb を明記し、[公式ロゴ](https://statsbomb.com/media-pack/)を使用します。取得したデータはローカルの data/ に保存し、再配布や商用利用の可否は提供元の条件に従って確認してください。
+
+## Metrica Sports Sample Data
+
+第13回では [Metrica Sports の Sample Game 1](https://github.com/metrica-sports/sample-data/tree/e706dd506b360d69d9d123d5b8026e7294b13996/data/Sample_Game_1) の匿名化されたイベントとホーム側のトラッキングデータを使います。[提供元の利用条件](https://github.com/metrica-sports/sample-data/blob/e706dd506b360d69d9d123d5b8026e7294b13996/README.md#legal-stuff)に従い、責任を持って利用し、公開時は Metrica Sports を出典として明記します。CSV は各自の環境で取得し、リポジトリに同梱しません。
+
+## PFF FC
+
+第13回応用編のデータ提供元は PFF FC です。[公式リリース](https://www.blog.fc.pff.com/blog/pff-fc-release-2022-world-cup-data)はサッカーコミュニティとの知見共有を推奨し、SNS 投稿時には @PFF_FC へのタグ付けを求めています。[更新版の案内](https://www.blog.fc.pff.com/blog/enhanced-2022-world-cup-dataset)でも分析の共有を呼びかけています。
+
+データや派生物の再配布を明示的に許諾するライセンスは確認できていません。以下はこの案内に基づく当プロジェクトの判断です。提供元から別途示された条件がある場合はその条件を優先します。
+
+- データ提供元を記事と図に明記し、自作コード、分析方法、考察、元データを復元できない集計統計と棒グラフを掲載します。ヒートマップを使う場合も個々の位置を復元できない粒度に限ります。
+- 元データ、仕様書、詳細な座標や連続走路、元データを復元できる表・図、登録後の共有 URL や認証情報は掲載しません。判断できない場合は掲載を控えます。

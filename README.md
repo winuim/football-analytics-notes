@@ -37,6 +37,40 @@ uv run jupyter notebook
 
 [第12回のボロノイ図](notebooks/11_voronoi.ipynb)ではドイツ対日本のイベントと StatsBomb 360 の選手位置を使います。初回はネット接続が必要で、取得済みのファイルは再利用します。
 
+[第13回のオフザボールの動き](notebooks/12_off_ball.ipynb)では Metrica Sports の Sample Game 1 を使います。初回はネット接続と約35 MBの空きが必要です。イベントとホーム側のトラッキングの CSV は `data/` に保存し、再実行時に再利用します。
+
+### 第13回の応用編だけに必要な PFF FC データ
+
+基礎編は上記の Metrica Sports サンプルを自動取得します。PFF 未登録でも上から実行できます。応用編では2022年11月23日のドイツ対日本を扱います。PFF の試合 ID は 3821 です。StatsBomb の ID とは異なります。
+
+1. [PFF FC の公式案内](https://www.blog.fc.pff.com/blog/enhanced-2022-world-cup-dataset)からニュースレター登録後の案内に従い、[利用条件の確認事項](THIRD_PARTY_NOTICES.md#pff-fc)を確認します。取得済みなら再取得は不要です。
+2. 下記の4ファイルをリポジトリ直下からの相対パスで配置します。圧縮ファイルは展開せず、同名の JSON は別のフォルダに置きます。仕様書は Tracking Data Specification v2.2 と Event Data Specification v2.5 を参照します。
+
+```text
+data/pff-world-cup-2022/
+├── Tracking Data/3821.jsonl.bz2
+├── Event Data/3821.json
+├── Metadata/3821.json
+└── Rosters/3821.json
+```
+
+3. 登録時の条件を確認してから上から順に実行します。4ファイルがそろっていれば応用編も実行し、不足があればパスを表示して応用編だけをスキップします。
+4. 対戦カード、名簿、時刻、フレーム間隔と重複、観測と推定、平滑化の影響を確認します。選手とボールを同時に観測できた時間帯を二等分し、各区間の距離の中央値を比較します。
+
+### 詳細図を手元で確認するには
+
+PFF FC の公式案内から取得した4ファイルを上記の手順で配置します。Jupyter は出力も自動保存するため、リポジトリのルートで次のコマンドを実行し、Git 管理外のコピーを使います。
+
+```bash
+git check-ignore data/off_ball_local.ipynb && cp -n notebooks/12_off_ball.ipynb data/off_ball_local.ipynb
+```
+
+パスが表示されたら、Jupyter で **data/off_ball_local.ipynb** を開き、コピーの中だけで `show_private_paths = True` に変更して全セルを実行します。既に同名のコピーがある場合は上書きされません。
+
+最後の図の上段では日本の8番候補とボールの位置を観測は線、推定は点で示します。下段は両方を観測できたときの距離の時系列です。欠損やフレームの飛びをまたいで線は引きません。取得時の利用条件に従い、詳細図や出力付きのコピーは共有せず、元の Notebook は `show_private_paths = False` のままにします。
+
+[PFF FC の公式リリース](https://www.blog.fc.pff.com/blog/pff-fc-release-2022-world-cup-data)は分析で得た知見の共有を勧めています。明示的な再配布ライセンスは確認できていません。そこで[本プロジェクトの公開方針](THIRD_PARTY_NOTICES.md#pff-fc)として、自作コード、方法、考察、元データを復元できない集計値とその図に限定します。詳細図は手元でのみ確認し、共有用には `show_private_paths = False` で全セルを再実行して、座標・連続走路や限定リンクが出力にもないことを確認してください。
+
 ## 学習記録と Zenn 記事
 
 [ロードマップ](docs/roadmap.md)から各回の実行済み Notebook と記事に進めます。Notebook と実行に必要な素材はここで管理し、下書き・掲載画像・Zenn CLI は [winuim/zenn-contents](https://github.com/winuim/zenn-contents#readme) で管理します。非公開の下書きの閲覧にはアクセス権が必要です。
