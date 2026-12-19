@@ -4,7 +4,7 @@
 
 ## テーマと成果物
 
-原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、第9回以降のファイル名と記事タイトルは案とする。記事と掲載画像は [zenn-contents](https://github.com/winuim/zenn-contents) で管理する。下書きの閲覧には権限が必要。公開後は Zenn の記事 URL に更新する。
+原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、第10回以降のファイル名と記事タイトルは案とする。記事と掲載画像は [zenn-contents](https://github.com/winuim/zenn-contents) で管理する。下書きの閲覧には権限が必要。公開後は Zenn の記事 URL に更新する。
 
 | 公式教材 | Notebook | Zenn 記事・企画 |
 | --- | --- | --- |
@@ -16,7 +16,7 @@
 | [第2章・線形回帰](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_LinearRegression.html) | [05_regression.ipynb](../notebooks/05_regression.ipynb) | [第6回 線形回帰を学び、xGと得点数の関係を調べてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-06-regression.md) |
 | [第2章・得点期待値](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_xGModelFit.html) | [06_xg.ipynb](../notebooks/06_xg.ipynb) | [第7回 シュートの距離と角度からxGを推定してみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-07-xg.md) |
 | [第3章・スカウティング](https://soccermatics.readthedocs.io/en/latest/gallery/lesson3/plot_RadarPlot.html) | [07_scouting.ipynb](../notebooks/07_scouting.ipynb) | [第8回 レーダーチャートで選手の特徴を比べてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-08-scouting.md) |
-| [第4章・プレー評価](https://soccermatics.readthedocs.io/en/latest/gallery/lesson4/plot_ExpectedThreat.html) | `08_xt.ipynb` | パス前後の脅威度（xT）の差を計算してみた |
+| [第4章・プレー評価](https://soccermatics.readthedocs.io/en/latest/gallery/lesson4/plot_ExpectedThreat.html) | [08_xt.ipynb](../notebooks/08_xt.ipynb) | [第9回 xTでパスによる脅威度の変化を計算してみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-09-xt.md) |
 | [第5章・ランダム性](https://soccermatics.readthedocs.io/en/latest/gallery/lesson5/plot_SimulateMatches.html) | `09_simulation.ipynb` | 同じ条件で試合を繰り返し、得点のばらつきを調べてみた |
 | [第5章・予測](https://soccermatics.readthedocs.io/en/latest/lesson5/Prediction.html) | `10_prediction.ipynb` | 試合結果の予測と実際の結果を比べてみた |
 | [第6章・空間分析](https://soccermatics.readthedocs.io/en/latest/gallery/lesson6/plot_VoronoiDiagrams.html) | `11_voronoi.ipynb` | ボロノイ図で各選手に最も近い領域を描いてみた |
