@@ -21,3 +21,9 @@
 ## Metrica Sports Sample Data
 
 第13回では [Metrica Sports の Sample Game 1](https://github.com/metrica-sports/sample-data/tree/e706dd506b360d69d9d123d5b8026e7294b13996/data/Sample_Game_1) の匿名化されたイベントとホーム側のトラッキングデータを使います。[提供元の利用条件](https://github.com/metrica-sports/sample-data/blob/e706dd506b360d69d9d123d5b8026e7294b13996/README.md#legal-stuff)に従い、責任を持って利用し、公開時は Metrica Sports を出典として明記します。CSV は各自の環境で取得し、リポジトリに同梱しません。
+
+## PFF FC
+
+第13回応用編は [PFF FC の2022年男子W杯データ提供案内](https://www.blog.fc.pff.com/blog/enhanced-2022-world-cup-dataset)を参照。公式案内では登録者の分析利用と SNS での知見の共有を案内し、@PFF_FC へのタグ付けを呼びかけています。個人学習の範囲で扱い、登録時の条件も確認してください。
+
+GitHub の Notebook 出力や集計表、グラフ、Zenn 記事での公開範囲と、必要な出典表示・ロゴの条件は未確認です。取得権限だけで公開可能とは判断しません。条件確認まで応用編の分析結果はローカルに限定します。元データ、仕様書、登録後の限定リンクや認証情報は掲載しません。

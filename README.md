@@ -39,6 +39,24 @@ uv run jupyter notebook
 
 [第13回のオフザボールの動き](notebooks/12_off_ball.ipynb)では Metrica Sports の Sample Game 1 を使います。初回はネット接続と約35 MBの空きが必要です。イベントとホーム側のトラッキングの CSV は `data/` に保存し、再実行時に再利用します。
 
+### 第13回の応用編だけに必要な PFF FC データ
+
+基礎編は上記の Metrica Sports サンプルを自動取得します。PFF 未登録でも上から実行できます。応用編では2022年11月23日のドイツ対日本を扱います。PFF の試合 ID は 3821 です。StatsBomb の ID とは異なります。
+
+1. [PFF FC の公式案内](https://www.blog.fc.pff.com/blog/enhanced-2022-world-cup-dataset)からニュースレター登録後の案内に従い、[利用条件の確認事項](THIRD_PARTY_NOTICES.md#pff-fc)を確認します。取得済みなら再取得は不要です。
+2. 下記の4ファイルをリポジトリ直下からの相対パスで配置します。圧縮ファイルは展開せず、同名の JSON は別のフォルダに置きます。仕様書は Tracking Data Specification v2.2 と Event Data Specification v2.5 を参照します。
+
+```text
+data/pff-world-cup-2022/
+├── Tracking Data/3821.jsonl.bz2
+├── Event Data/3821.json
+├── Metadata/3821.json
+└── Rosters/3821.json
+```
+
+3. 個人分析の条件を確認後、ローカルで応用編の `use_pff = True` を設定して上から実行します。初期値は False です。不足ファイルがあれば一覧を表示し、応用編だけをスキップします。
+4. 対戦カード、名簿、映像時刻、フレーム間隔と重複、可視性と背番号の信頼度を出力で確認します。選手とボールがともに観測された区間だけを距離のグラフで確認できます。共有条件を確認できるまで、応用編の出力を含む Notebookは公開やコミットをしないでください。
+
 ## 学習記録と Zenn 記事
 
 [ロードマップ](docs/roadmap.md)から各回の実行済み Notebook と記事に進めます。Notebook と実行に必要な素材はここで管理し、下書き・掲載画像・Zenn CLI は [winuim/zenn-contents](https://github.com/winuim/zenn-contents#readme) で管理します。非公開の下書きの閲覧にはアクセス権が必要です。

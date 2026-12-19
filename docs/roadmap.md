@@ -20,7 +20,7 @@
 | [第5章・ランダム性](https://soccermatics.readthedocs.io/en/latest/gallery/lesson5/plot_SimulateMatches.html) | [09_simulation.ipynb](../notebooks/09_simulation.ipynb) | [第10回 試合をシミュレーションして得点のばらつきを調べてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-10-simulation.md) |
 | [第5章・予測](https://soccermatics.readthedocs.io/en/latest/lesson5/Prediction.html) | [10_prediction.ipynb](../notebooks/10_prediction.ipynb) | [第11回 試合結果を予測し、実際の結果と比べてみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-11-prediction.md) |
 | [第6章・空間分析](https://soccermatics.readthedocs.io/en/latest/gallery/lesson6/plot_VoronoiDiagrams.html) | [11_voronoi.ipynb](../notebooks/11_voronoi.ipynb) | [第12回 ボロノイ図でピッチ上の空間を分析してみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-12-voronoi.md) |
-| [第7章・位置と動き](https://soccermatics.readthedocs.io/en/latest/lesson7/OffBallRuns.html) | [12_off_ball.ipynb](../notebooks/12_off_ball.ipynb) | [第13回 ボールを持たない選手の動きを追ってみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-13-off-ball.md) |
+| [第7章・位置と動き](https://soccermatics.readthedocs.io/en/latest/lesson7/OffBallRuns.html) | [12_off_ball.ipynb](../notebooks/12_off_ball.ipynb)（基礎編は Metrica Sports、応用編は PFF FC ドイツ対日本・試合 ID 3821） | [第13回 ボールを持たない選手の動きを追ってみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-13-off-ball.md) |
 | [発展・第8章・身体データ](https://soccermatics.readthedocs.io/en/latest/gallery/lesson8/plot_AccDecRatio.html) | `13_acceleration.ipynb` | 選手の加速と減速の比を計算してみた |
 | [発展・第9章・クラスタリング](https://soccermatics.readthedocs.io/en/latest/gallery/lesson9/plot_ClusteringProgressivePasses.html) | `14_clusters.ipynb` | 前進するパスを似た軌道ごとにまとめてみた |
 
