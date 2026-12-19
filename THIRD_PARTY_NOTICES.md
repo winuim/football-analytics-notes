@@ -17,3 +17,7 @@
 [提供元のリポジトリ](https://github.com/statsbomb/open-data)で、研究やサッカー分析に関心のある人向けに一部の大会データが公開されています。利用前に同リポジトリのライセンス PDF と [利用条件](https://github.com/statsbomb/open-data#terms--conditions)を確認してください。
 
 分析結果や知見を Zenn などで公開・共有・配布する際は、データ提供元として StatsBomb を明記し、[公式ロゴ](https://statsbomb.com/media-pack/)を使用します。取得したデータはローカルの data/ に保存し、再配布や商用利用の可否は提供元の条件に従って確認してください。
+
+## Metrica Sports Sample Data
+
+第13回では [Metrica Sports の Sample Game 1](https://github.com/metrica-sports/sample-data/tree/e706dd506b360d69d9d123d5b8026e7294b13996/data/Sample_Game_1) の匿名化されたイベントとホーム側のトラッキングデータを使います。[提供元の利用条件](https://github.com/metrica-sports/sample-data/blob/e706dd506b360d69d9d123d5b8026e7294b13996/README.md#legal-stuff)に従い、責任を持って利用し、公開時は Metrica Sports を出典として明記します。CSV は各自の環境で取得し、リポジトリに同梱しません。
