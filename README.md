@@ -69,7 +69,7 @@ git check-ignore data/off_ball_local.ipynb && cp -n notebooks/12_off_ball.ipynb 
 
 最後の図の上段では日本の8番候補とボールの位置を観測は線、推定は点で示します。下段は両方を観測できたときの距離の時系列です。欠損やフレームの飛びをまたいで線は引きません。取得時の利用条件に従い、詳細図や出力付きのコピーは共有せず、元の Notebook は `show_private_paths = False` のままにします。
 
-[PFF FC の公式リリース](https://www.blog.fc.pff.com/blog/pff-fc-release-2022-world-cup-data)は分析で得た知見の共有を勧めています。明示的な再配布ライセンスは確認できていません。そこで[本プロジェクトの公開方針](THIRD_PARTY_NOTICES.md#pff-fc)として、自作コード、方法、考察、元データを復元できない集計値とその図に限定します。詳細図は手元でのみ確認し、共有用には `show_private_paths = False` で全セルを再実行して、座標・連続走路や限定リンクが出力にもないことを確認してください。
+[PFF FC の公式リリース](https://www.blog.fc.pff.com/blog/pff-fc-release-2022-world-cup-data)は分析で得た知見の共有を勧めています。明示的な再配布ライセンスは確認できていません。そこで[本プロジェクトの公開方針](THIRD_PARTY_NOTICES.md#pff-fc)として、今回の場面に限り、集計値に加えて0.5秒間隔の走路と距離の推移を図で掲載します。この間隔は本プロジェクトの判断で、提供元が許諾した基準ではありません。全フレームの詳細図や座標データは共有しません。共有用には `show_private_paths = False` で全セルを再実行して、座標データ・全フレームの走路や限定リンクが出力にもないことを確認してください。
 
 ## 学習記録と Zenn 記事
 
