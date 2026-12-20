@@ -23,6 +23,7 @@
 | [第7章・位置と動き](https://soccermatics.readthedocs.io/en/latest/lesson7/OffBallRuns.html) | [12_off_ball.ipynb](../notebooks/12_off_ball.ipynb)（基礎編は Metrica Sports、応用編は PFF FC ドイツ対日本・試合 ID 3821） | [第13回 ボールを持たない選手の動きを追ってみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-13-off-ball.md) |
 | [発展・第8章・身体データ](https://soccermatics.readthedocs.io/en/latest/gallery/lesson8/plot_AccDecRatio.html) | [13_acceleration.ipynb](../notebooks/13_acceleration.ipynb) | [第14回 加速と減速の指標を計算してみる（発展）](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-14-acceleration.md) |
 | [発展・第9章・クラスタリング](https://soccermatics.readthedocs.io/en/latest/gallery/lesson9/plot_ClusteringProgressivePasses.html) | [14_clusters.ipynb](../notebooks/14_clusters.ipynb) | [第15回 前進するパスをクラスタリングしてみる（発展）](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-15-clusters.md) |
+| [発展・第4章の応用・プレーの評価](https://soccermatics.readthedocs.io/en/latest/lesson4/EvaluatingActions.html) | [15_dribbles.ipynb](../notebooks/15_dribbles.ipynb) | [第16回 ドリブルの成功と失敗を可視化してみる（発展）](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-16-dribbles.md) |
 
 予測やモデル評価は教材の演習と記事の範囲で扱う。[第10章の Web アプリ](https://soccermatics.readthedocs.io/en/latest/lesson10/Streamlit.html)、実用アプリ、分析基盤、ダッシュボード、サービス運用、データ取得基盤は対象外とする。必要になったら別リポジトリで独自に実装し、ライセンスも別途選ぶ。教材由来のコードのライセンスは維持する。
 
