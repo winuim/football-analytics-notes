@@ -4,7 +4,7 @@
 
 ## テーマと成果物
 
-原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、第15回以降のファイル名と記事タイトルは案とする。記事と掲載画像は [zenn-contents](https://github.com/winuim/zenn-contents) で管理する。下書きの閲覧には権限が必要。公開後は Zenn の記事 URL に更新する。
+原則として表の1行を1テーマとし、`notebooks/` に Notebook を1冊、Zenn に「やってみた」記事を1本用意する。小さなテーマはまとめてもよい。左列は公式教材へのリンク。番号は学習順を示し、記事と掲載画像は [zenn-contents](https://github.com/winuim/zenn-contents) で管理する。下書きの閲覧には権限が必要。公開後は Zenn の記事 URL に更新する。
 
 | 公式教材 | Notebook | Zenn 記事・企画 |
 | --- | --- | --- |
@@ -22,7 +22,7 @@
 | [第6章・空間分析](https://soccermatics.readthedocs.io/en/latest/gallery/lesson6/plot_VoronoiDiagrams.html) | [11_voronoi.ipynb](../notebooks/11_voronoi.ipynb) | [第12回 ボロノイ図でピッチ上の空間を分析してみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-12-voronoi.md) |
 | [第7章・位置と動き](https://soccermatics.readthedocs.io/en/latest/lesson7/OffBallRuns.html) | [12_off_ball.ipynb](../notebooks/12_off_ball.ipynb)（基礎編は Metrica Sports、応用編は PFF FC ドイツ対日本・試合 ID 3821） | [第13回 ボールを持たない選手の動きを追ってみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-13-off-ball.md) |
 | [発展・第8章・身体データ](https://soccermatics.readthedocs.io/en/latest/gallery/lesson8/plot_AccDecRatio.html) | [13_acceleration.ipynb](../notebooks/13_acceleration.ipynb) | [第14回 加速と減速の指標を計算してみる（発展）](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-14-acceleration.md) |
-| [発展・第9章・クラスタリング](https://soccermatics.readthedocs.io/en/latest/gallery/lesson9/plot_ClusteringProgressivePasses.html) | `14_clusters.ipynb` | 前進するパスを似た軌道ごとにまとめてみた |
+| [発展・第9章・クラスタリング](https://soccermatics.readthedocs.io/en/latest/gallery/lesson9/plot_ClusteringProgressivePasses.html) | [14_clusters.ipynb](../notebooks/14_clusters.ipynb) | [第15回 前進するパスをクラスタリングしてみる（発展）](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-15-clusters.md) |
 
 予測やモデル評価は教材の演習と記事の範囲で扱う。[第10章の Web アプリ](https://soccermatics.readthedocs.io/en/latest/lesson10/Streamlit.html)、実用アプリ、分析基盤、ダッシュボード、サービス運用、データ取得基盤は対象外とする。必要になったら別リポジトリで独自に実装し、ライセンスも別途選ぶ。教材由来のコードのライセンスは維持する。
 
