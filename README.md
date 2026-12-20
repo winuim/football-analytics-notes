@@ -39,6 +39,8 @@ uv run jupyter notebook
 
 [第13回のオフザボールの動き](notebooks/12_off_ball.ipynb)では Metrica Sports の Sample Game 1 を使います。初回はネット接続と約35 MBの空きが必要です。イベントとホーム側のトラッキングの CSV は `data/` に保存し、再実行時に再利用します。
 
+[第14回の加速と減速](notebooks/13_acceleration.ipynb)は同じホーム側の CSV だけを使います。第13回を実行していなくても、上から実行すれば初回に約32 MBを取得します。PFF FC の登録は不要です。
+
 ### 第13回の応用編だけに必要な PFF FC データ
 
 基礎編は上記の Metrica Sports サンプルを自動取得します。PFF 未登録でも上から実行できます。応用編では2022年11月23日のドイツ対日本を扱います。PFF の試合 ID は 3821 です。StatsBomb の ID とは異なります。
