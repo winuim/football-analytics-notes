@@ -16,6 +16,9 @@
 
 - ここでは Notebook、Python/uv 環境、学習資料、実行に必要な画像と利用条件を管理する。記事・掲載用画像・Zenn CLI は [winuim/zenn-contents](https://github.com/winuim/zenn-contents) で管理し、記事側の AGENTS.md と README に従う。自動同期や submodule は使わない。
 - 記事には対応する Notebook へのリンクを記載し、下書きのままプレビューして実行結果と照合する。分析用 PR と記事用 PR の双方に相手の PR と分析側 Issue の URL、検証結果を記載する。
+- シリーズ内の過去記事に言及するときは、本文での最初の参照に対応する `https://zenn.dev/winuim/articles/<slug>` へのリンクを付ける。「前回」も対象とし、同じ記事へのリンクを何度も繰り返さない。GitHub の記事 Markdown へはリンクしない。
+- Notebook・自作コード・データ・仕様書・ライセンスへの GitHub リンクは維持し、リンク文言で用途を明示する。過去記事へのリンクと Notebook へのリンクを混同しない。
+- プレビュー時に過去記事のリンク漏れとリンク先を確認する。下書きでは Zenn URL の slug が `zenn-contents/articles/<slug>.md` と一致することを確認し、公開後にリンクが開けることを確認する。公開前の 404 を理由に GitHub URL に置き換えない。
 - 両方のレビュー、マージ、成果物とリンクの確認後に Issue を手動で閉じる。片方のマージで自動クローズしない。本人の指示なしにマージや記事公開を行わない。
 
 ## 開発範囲
