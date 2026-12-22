@@ -1,0 +1,13 @@
+[project]
+name = "vaep-lesson"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib",
+    "multimethod<2",  # pandera が使う overload を含む版
+    "notebook>=7",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "socceraction>=1.5.3",
+]

@@ -49,6 +49,17 @@ uv run jupyter notebook
 
 [第18回のパス成功確率](notebooks/17_xpass.ipynb)は、同じ[固定版](https://github.com/hudl/open-data/tree/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data)の64試合を使います。上から実行すると学習50試合・検証13試合でモデルを比較し、最後にドイツ対日本のパスを振り返ります。
 
+### 第19回の VAEP 専用環境
+
+[第19回](notebooks/18_vaep.ipynb)は socceraction 1.5.3 が NumPy 1系を必要とするため、通常環境（NumPy 2系）と分けます。リポジトリ直下から次の順で起動し、専用環境の Python で全セルを実行します。
+
+```sh
+uv sync --project environments/vaep --locked
+uv run --project environments/vaep --locked jupyter notebook
+```
+
+第18回と同じ[固定版](https://github.com/hudl/open-data/tree/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data)の64試合を再利用します（未取得時は約200 MB）。ドイツ対日本を除外して得点・失点の見込みを学習し、日独戦の成功パスを第9回の xT と比較します。
+
 ### 第13回の応用編だけに必要な PFF FC データ
 
 基礎編は上記の Metrica Sports サンプルを自動取得します。PFF 未登録でも上から実行できます。応用編では2022年11月23日のドイツ対日本を扱います。PFF の試合 ID は 3821 です。StatsBomb の ID とは異なります。
