@@ -27,6 +27,7 @@
 | [発展・第4章の応用・xT](https://soccermatics.readthedocs.io/en/latest/gallery/lesson4/plot_ExpectedThreat.html) | [16_carries.ipynb](../notebooks/16_carries.ipynb) | [第17回 ボールを運ぶプレーを評価してみる（発展）](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-17-carries.md) |
 | [発展・第2章の応用・ロジスティック回帰](https://soccermatics.readthedocs.io/en/latest/gallery/lesson2/plot_xGModelFit.html) | [17_xpass.ipynb](../notebooks/17_xpass.ipynb) | [第18回 パスの成功率を、難しさと一緒に見てみた](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-18-xpass.md) |
 | [発展・VAEP](https://socceraction.readthedocs.io/en/latest/documentation/valuing_actions/vaep.html) | [18_vaep.ipynb](../notebooks/18_vaep.ipynb) | [第19回 VAEPでパスとキャリーを振り返る](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-19-vaep.md) |
+| 発展・第15回と第17回の応用 | [19_press_escape.ipynb](../notebooks/19_press_escape.ipynb) | [第20回 自陣でプレッシャーを受けたあと、日本はどこから前進できたか](https://github.com/winuim/zenn-contents/blob/main/articles/soccermatics-20-press-escape.md) |
 
 予測やモデル評価は教材の演習と記事の範囲で扱う。[第10章の Web アプリ](https://soccermatics.readthedocs.io/en/latest/lesson10/Streamlit.html)、実用アプリ、分析基盤、ダッシュボード、サービス運用、データ取得基盤は対象外とする。必要になったら別リポジトリで独自に実装し、ライセンスも別途選ぶ。教材由来のコードのライセンスは維持する。
 
