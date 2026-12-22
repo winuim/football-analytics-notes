@@ -49,6 +49,8 @@ uv run jupyter notebook
 
 [第18回のパス成功確率](notebooks/17_xpass.ipynb)は、同じ[固定版](https://github.com/hudl/open-data/tree/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data)の64試合を使います。上から実行すると学習50試合・検証13試合でモデルを比較し、最後にドイツ対日本のパスを振り返ります。
 
+[第20回の自陣からの前進](notebooks/19_press_escape.ipynb)は通常環境で上から実行します。第18回と同じ固定版のドイツ対日本（3857284）を使い、プレッシャー下の起点と続く最大3件を追います。補足では日本の全4試合を通常時間で比較します。初回に未取得の試合をダウンロードします。
+
 ### 第19回の VAEP 専用環境
 
 [第19回](notebooks/18_vaep.ipynb)は socceraction 1.5.3 が NumPy 1系を必要とするため、通常環境（NumPy 2系）と分けます。リポジトリ直下から次の順で起動し、専用環境の Python で全セルを実行します。
